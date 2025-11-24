@@ -1,0 +1,116 @@
+/* GERAL */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+}
+
+/* HEADER */
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 20px 0;
+}
+
+header h1 {
+    text-align: center;
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #f1c40f;
+}
+
+/* PESQUISA */
+.pesquisa {
+    text-align: center;
+    padding: 30px;
+}
+
+.pesquisa input {
+    width: 50%;
+    padding: 10px;
+}
+
+.pesquisa button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* LIVROS */
+.livros-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.livro img {
+    width: 150px;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.livro img:hover {
+    transform: scale(1.1);
+}
+
+/* CATEGORIAS */
+.categorias {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.botao-categoria {
+    padding: 15px 25px;
+    background: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.botao-categoria:hover {
+    background: #2980b9;
+}
+
+/* LISTAS */
+.lista-livros {
+    text-align: center;
+    list-style: none;
+}
+
+.lista-livros li {
+    padding: 8px;
+}
+
+/* FOOTER */
+footer {
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 30px;
+}
